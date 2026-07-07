@@ -1,4 +1,5 @@
 from core.garmin import get_daily_summary
+from core.goals import add_goal, complete_goal, list_goals
 
 
 def get_health_summary(day: str | None = None) -> dict:
@@ -11,4 +12,4 @@ def get_health_summary(day: str | None = None) -> dict:
     return get_daily_summary(day)
 
 
-TOOLS = [get_health_summary]
+TOOLS = [get_health_summary, add_goal, list_goals, complete_goal]
