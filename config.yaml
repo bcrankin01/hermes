@@ -1,0 +1,3 @@
+whisper:
+  binary: "/path/to/whisper.cpp/main"
+  model: "/path/to/whisper.cpp/models/ggml-base.en.bin"
