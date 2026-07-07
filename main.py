@@ -3,6 +3,7 @@ import wave
 
 import pyaudio
 
+from core.assistant import ask
 from core.stt import transcribe
 from core.wake_word import CHANNELS, CHUNK, FORMAT, RATE, listen_for_wake_word, load_model
 
@@ -42,6 +43,9 @@ def main():
                 text = transcribe(tmp.name)
 
             print(f"You said: {text}")
+
+            reply = ask(text)
+            print(f"Hermes: {reply}")
     except KeyboardInterrupt:
         print("\nShutting down...")
     finally:

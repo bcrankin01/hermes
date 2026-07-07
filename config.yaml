@@ -1,3 +1,7 @@
 whisper:
   binary: "/path/to/whisper.cpp/main"
   model: "/path/to/whisper.cpp/models/ggml-base.en.bin"
+
+ollama:
+  host: "http://localhost:11434"
+  model: "llama3.1"
