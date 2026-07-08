@@ -29,7 +29,7 @@ def listen_for_wake_word(model, audio_stream):
 
     while True:
         # read raw bytes from the mic
-        audio_bytes = audio_stream.rea(CHUNK, exception_on_overflow=False)
+        audio_bytes = audio_stream.read(CHUNK, exception_on_overflow=False)
 
         # Convert raw bytes to numpy array of ints
         # OpenWakeWord needs numbers, not bytes
